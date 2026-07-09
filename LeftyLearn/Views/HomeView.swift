@@ -53,6 +53,8 @@ struct HomeView: View {
         switch unit.title {
         case "Warm-ups":
             WarmUpListView()
+        case "Numbers":
+            NumbersListView()
         default:
             Text("Coming soon")
         }
